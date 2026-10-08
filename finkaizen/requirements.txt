@@ -1,0 +1,6 @@
+streamlit>=1.50
+sqlalchemy>=2.0
+plotly>=5.24
+pandas>=2.0
+pypdf>=4.0
+reportlab>=4.0   # only to regenerate the sample PDF statements
